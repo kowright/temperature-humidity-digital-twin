@@ -70,6 +70,8 @@ listener 1883
 allow_anonymous true
 ```
 
+Use executable in `BuildsTempHumidity/RoomTemp.exe`
+
 </details>
 
 <details> 
@@ -105,6 +107,8 @@ local configuration file for Mosquitto broker:
 listener 1883
 allow_anonymous true
 ```
+
+Use executable in `BuildsBidirectional/RoomTemp.exe`
 
 ## System Architecture
 
